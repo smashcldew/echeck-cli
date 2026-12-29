@@ -2,6 +2,8 @@
 
 [English](README.md) | 繁體中文
 
+目前版本：**v1.1.1**
+
 檢查你的專案有沒有把 `.env`、私鑰、憑證等敏感檔案**保護好**的零相依 CLI / 函式庫。
 A zero-dependency CLI and library that checks your secrets (`.env`, keys, credentials) are covered by `.gitignore` / `.dockerignore` / `.npmignore`, are not tracked by git, and are not hard-coded in source.
 
